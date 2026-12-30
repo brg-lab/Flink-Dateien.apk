@@ -41,5 +41,5 @@ Benötigt Android 6 oder neuer, für Ferry Android 7.
 
 ## Bildschirmfoto
 
-<img width="300" alt="Startseite von Flink Dateien" src="screenshot.jpg" />
+<img width="300" alt="Startseite von Flink Dateien" src="pic_Flink Dateien.jpg" />
 
