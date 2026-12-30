@@ -35,7 +35,7 @@ Benötigt Android 6 oder neuer, für Ferry Android 7.
 
 ## Hinweise
 
-- Version 1.7, noch nicht auf vielen Geräten getestet. Wichtige Dateien vorher sichern.
+- Version 1.8, noch nicht auf vielen Geräten getestet. Wichtige Dateien vorher sichern.
 - RAR und 7z werden nicht unterstützt.
 - Inoffizielles Projekt nach dem Konzept von [rustyfiles](https://github.com/gelenmedya/rustyfiles). Der Ferry-Kern stammt von dort (MIT-Lizenz).
 
