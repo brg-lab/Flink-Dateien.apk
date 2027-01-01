@@ -9,6 +9,7 @@ Flink Dateien ist ein schlanker Dateimanager für Android (rund 3 MB). Er verwal
 - **Drag & Drop:** auf Ordner, Tabs, ins andere Fenster und in andere Apps
 - **Vorschau:** Bilder, PDF und Textdateien
 - **ZIP:** wie einen Ordner öffnen, packen und entpacken
+- **Verknüpfungen:** Ordner und Dateien auf den Startbildschirm legen, Web-Links als Datei speichern (auch über «Teilen» im Browser)
 - **Finden:** Suche, Favoriten und Übersicht der Speicherbelegung
 
 ## Übertragen
@@ -35,7 +36,7 @@ Benötigt Android 6 oder neuer, für Ferry Android 7.
 
 ## Hinweise
 
-- Version 1.8, noch nicht auf vielen Geräten getestet. Wichtige Dateien vorher sichern.
+- Version 1.9, noch nicht auf vielen Geräten getestet. Wichtige Dateien vorher sichern.
 - RAR und 7z werden nicht unterstützt.
 - Inoffizielles Projekt nach dem Konzept von [rustyfiles](https://github.com/gelenmedya/rustyfiles). Der Ferry-Kern stammt von dort (MIT-Lizenz).
 
